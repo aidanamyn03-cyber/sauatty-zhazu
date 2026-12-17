@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сауатты жазуға қадам</title>
+<meta name="claude:search" content="Бастауыш сынып оқушыларында дисграфия мен дислексияның алдын алуға арналған оқу платформасы. Балаларға тоғыз ойын, бір минуттық оқу тренажері мен жылдамдық графигі, ата-ана мен мұғалімге арналған тексеру парағы, 39 сабақтың тізімі және кеңестер бар. Көк және сары түсті, қазақ тіліндегі мектеп сайты.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=PT+Sans:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--blue:#2F5DA8;--deep:light-dark(#1B2A4A,#0F1A30);--sun:#FFC93C;--orange:#B85A0B;--paper:light-dark(#FFFDF6,#141C2E);--card:light-dark(#FFFFFF,#1D2740);--ink:light-dark(#1B2A4A,#EEF2FA);--soft:light-dark(#4A5672,#B9C4DA);--line:light-dark(#E5DFCF,#2E3A57);--tint:light-dark(#E9EFF9,#22325A);--ok:light-dark(#2F5DA8,#8FB2EC);--no:light-dark(#B85A0B,#F2A65A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 'PT Sans',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Nunito,Verdana,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:900;margin-bottom:10px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.lead{color:var(--soft);max-width:68ch;margin-bottom:28px}
+a{color:inherit}
+button,input,select{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+html{scroll-padding-top:72px}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:var(--blue);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:60px}
+nav b{font-family:Nunito,sans-serif;font-weight:900;font-size:19px;white-space:nowrap}
+nav .links{display:flex;gap:4px;overflow-x:auto;margin-left:auto}
+nav .links a{text-decoration:none;font-weight:700;white-space:nowrap;padding:8px 12px;border-radius:10px;color:#E6ECF7}
+nav .links a[aria-current=page]{background:#fff;color:var(--blue)}
+@media(max-width:700px){nav .wrap{flex-wrap:wrap;padding-block:6px}nav .links{margin-left:0;width:100%}}
+</style>
+<nav><div class="wrap"><b>Сауатты жазуға қадам</b><div class="links" id="links"></div></div></nav>
+
+<!-- ===== Басты бет ===== -->
+<style>
+.hero{background:var(--blue);color:#fff;padding:36px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(30px,4.4vw,48px);font-weight:900;margin:0 0 16px}
+.hero p.sub{font-size:18px;color:#E6ECF7;max-width:34em;margin-bottom:24px}
+.facts3{display:flex;gap:26px;flex-wrap:wrap;margin-bottom:26px}
+.facts3 div{font-size:15px;color:#E6ECF7}
+.facts3 b{display:block;font-family:Nunito,sans-serif;font-size:32px;color:var(--sun);line-height:1.1}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;font-family:Nunito,sans-serif;font-size:17px;border:0}
+.btn.y{background:var(--sun);color:#1B2A4A}
+.btn.o{border:2px solid #fff;color:#fff;background:transparent}
+.btn.b{background:var(--blue);color:#fff}
+.btn.l{border:2px solid var(--blue);color:var(--ink);background:transparent}
+.hero svg{width:100%;height:auto;display:block}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.who a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.who a:hover{border-color:var(--blue)}
+.who h3{font-size:21px;margin-bottom:6px}
+.who p{color:var(--soft)}
+.who small{display:block;margin-top:12px;color:var(--ok);font-weight:700}
+.mods{display:grid;gap:10px}
+.mrow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.mrow h3{font-size:19px}.mrow small{color:var(--soft);font-weight:700}.mrow p{color:var(--soft);font-size:16px}
+.mbar{height:8px;background:var(--tint);border-radius:4px;margin-top:8px;overflow:hidden}.mbar span{display:block;height:100%;background:var(--blue)}
+@media(max-width:820px){.hero .wrap,.who{grid-template-columns:1fr}.hero svg{max-width:480px;margin:0 auto}.mrow{grid-template-columns:1fr;gap:4px}}
+</style>
+<main>
+<div data-view="home">
+<header class="hero"><div class="wrap">
+<div>
+<h1>Дисграфия мен дислексияның алдын алу платформасы</h1>
+<p class="sub">Бала ойнап жаттығады, мұғалім дайын сабақ алады, ата-ана баласының оқуын бақылайды. Бәрі «Сауатты жазуға қадам» әдістемелік құралына негізделген.</p>
+<div class="facts3"><div><b>13</b>ойын</div><div><b>39</b>сабақ</div><div><b>1</b>минуттық оқу тренажері</div></div>
+<div class="btns"><a class="btn y" href="#games">Ойындарды ашу</a><a class="btn o" href="#check">Тексеру парағы</a></div>
+</div>
+<svg viewBox="0 0 560 420" role="img" aria-label="Ашық дәптер, үстінде буындар мен дыбыс жұптары жазылған, қасында қарындаш">
+<ellipse cx="280" cy="392" rx="230" ry="16" fill="#1B2A4A" opacity=".25"/>
+<g transform="rotate(-4 280 210)">
+<path d="M40 70 Q160 40 278 78 L278 380 Q160 344 40 372Z" fill="#FFFDF6"/><path d="M520 70 Q400 40 282 78 L282 380 Q400 344 520 372Z" fill="#FFFDF6"/><path d="M278 78 L282 78 L282 380 L278 380Z" fill="#C9D3E6"/>
+<g stroke="#C9D3E6" stroke-width="2"><path d="M64 120 Q160 98 262 124M64 160 Q160 138 262 164M64 200 Q160 178 262 204M64 240 Q160 218 262 244M64 280 Q160 258 262 284M64 320 Q160 298 262 324"/><path d="M298 124 Q400 98 496 120M298 164 Q400 138 496 160M298 204 Q400 178 496 200M298 244 Q400 218 496 240M298 284 Q400 258 496 280M298 324 Q400 298 496 320"/></g>
+<g font-family="Nunito, sans-serif" font-weight="900" fill="#2F5DA8"><text x="78" y="150" font-size="40">ба-ла</text><text x="78" y="232" font-size="40" fill="#1B2A4A">қ – к</text><text x="78" y="312" font-size="40" fill="#B85A0B">ұ – ү</text><text x="310" y="150" font-size="40">мек-теп</text><text x="310" y="232" font-size="40" fill="#1B2A4A">п – н</text><text x="310" y="312" font-size="36" fill="#B85A0B">үй → үйлер</text></g></g>
+<g transform="rotate(32 470 120)"><rect x="380" y="108" width="170" height="24" rx="4" fill="#FFC93C"/><rect x="530" y="108" width="20" height="24" fill="#E8B9C2"/><path d="M380 108 L350 120 L380 132Z" fill="#F2D3A2"/><path d="M350 120 L360 116 L360 124Z" fill="#1B2A4A"/></g>
+<g font-family="Nunito, sans-serif" font-weight="900" fill="#E6ECF7"><text x="20" y="44" font-size="44" fill="#FFC93C">ә</text><text x="500" y="400" font-size="40">ң</text><text x="12" y="410" font-size="38">ғ</text><text x="250" y="34" font-size="36">ө</text></g>
+</svg>
+</div></header>
+<section><div class="wrap">
+<h2>Кімге не бар?</h2>
+<p class="lead">Платформаның әр бөлімі белгілі бір адамға арналған.</p>
+<div class="who">
+<a href="#games"><h3>Балаға</h3><p>13 ойын: әріп танымайтындарға суретпен, оқи бастағандарға сөзбен. Әр ойында жинаған жұлдыздар сақталады.</p><small>Ойындар →</small></a>
+<a href="#lessons"><h3>Мұғалім мен логопедке</h3><p>39 сабақтың тізімі, 30 минуттық сабақ құрылымы, 5 минуттық логопедиялық минут үлгілері.</p><small>Сабақтар →</small></a>
+<a href="#check"><h3>Ата-анаға</h3><p>Тексеру парағы, бір минуттық оқу тренажері және үйде жаттығу бойынша кеңестер.</p><small>Тексеру парағы →</small></a>
+</div>
+</div></section>
+<section style="background:var(--tint)"><div class="wrap">
+<h2>0-қадам және бес модуль</h2>
+<p class="lead">Тапсырмалар қазақ тілінің ерекшеліктеріне сай құрастырылған: үндестік заңы, ұқсас дыбыстар, ә, ғ, қ, ң, ө, ұ, ү, і әріптері, жалғаулар.</p>
+<div class="mods" id="mods"></div>
+</div></section>
+</div>
+
+<!-- ===== Ойындар ===== -->
+<style>
+.ghub{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+.gcard{text-align:left;display:flex;flex-direction:column;justify-content:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;color:var(--ink)}
+.gcard:hover{border-color:var(--blue)}
+.gcard small{color:var(--soft);font-weight:700}
+.gcard h3{font-size:19px;margin:4px 0 6px}
+.gcard p{color:var(--soft);font-size:15px}
+.stars{color:var(--sun);font-size:20px;letter-spacing:2px;margin-top:8px}
+.stars i{font-style:normal;color:var(--line)}
+.game{background:var(--card);border-radius:22px;padding:26px;border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:center;min-height:400px;margin-top:18px}
+.word{font-family:Nunito,sans-serif;font-weight:900;font-size:clamp(42px,7.5vw,78px);text-align:center;padding:18px 0;letter-spacing:.02em}
+.word.s{font-size:clamp(24px,3.6vw,36px);line-height:1.3}
+.qtext{text-align:center;color:var(--soft);font-weight:700}
+.opts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.opts button{min-height:52px;min-width:84px;padding:0 18px;border-radius:14px;border:0;background:var(--sun);color:#1B2A4A;font-family:Nunito,sans-serif;font-weight:900;font-size:22px}
+.opts button.used{opacity:.35}
+.mir button{font-size:46px;min-width:88px;min-height:88px;background:var(--tint);color:var(--ink)}
+.mir button.m span{display:inline-block;transform:scaleX(-1)}
+.fb{min-height:28px;text-align:center;margin-top:14px;font-weight:700}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.side h3{font-size:22px;margin-bottom:8px}
+.side p{color:var(--soft);margin-bottom:10px}
+.score{font-family:Nunito,sans-serif;font-weight:900;font-size:40px;color:var(--ok)}
+.prog{height:10px;background:var(--tint);border-radius:5px;overflow:hidden;margin:6px 0 14px}
+.prog span{display:block;height:100%;background:var(--sun);transition:width .3s}
+.sch{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;max-width:380px;margin:0 auto}
+.sch button{aspect-ratio:1;border:2px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font-family:Nunito,sans-serif;font-weight:900;font-size:clamp(20px,4vw,30px)}
+.sch button.done{background:var(--tint);color:var(--soft);border-color:var(--tint)}
+.word svg{width:clamp(140px,28vw,220px);height:auto}
+.picopts{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.picopts button{background:var(--tint);border:2px solid var(--line);border-radius:16px;padding:8px}
+.picopts button svg{width:110px;height:110px;display:block}
+.back{background:none;border:0;color:var(--ok);font-weight:700;padding:8px 0}
+.row2{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:760px){.game{grid-template-columns:1fr}}
+</style>
+<section data-view="games" hidden><div class="wrap">
+<div id="hubv">
+<h2>Ойнап үйренейік</h2>
+<p class="lead">Әр ойында 10 сұрақ. Сөзді міндетті түрде дауыстап айт: дыбысты естіген сайын құлақ та жаттығады. 10 сұрақтың 9-ына дұрыс жауап берсең – 3 жұлдыз.</p>
+<h3 style="font-size:22px;margin:6px 0 4px">Әріп танымайтын, әлі оқи алмайтын балаларға</h3>
+<p style="color:var(--soft);margin-bottom:12px">Бұл ойындарда оқу керек емес: бала суретке қарап, атын айтады, тыңдайды, саусағымен әріп салады. Ересек қасында отырып, сөзді анық айтып береді.</p>
+<div class="ghub" id="hub0"></div>
+<h3 style="font-size:22px;margin:30px 0 12px">Оқи бастаған балаларға</h3>
+<div class="ghub" id="hub"></div>
+<p class="small" style="color:var(--soft);font-size:14px;margin-top:16px">Жұлдыздар осы құрылғыда ғана сақталады.</p>
+</div>
+<div id="playv" hidden>
+<button class="back" id="back" type="button">← Барлық ойындар</button>
+<div class="game">
+<div>
+<p class="qtext" id="q"></p>
+<p class="word" id="w"></p>
+<p class="qtext" id="cap" hidden></p>
+<canvas id="cv" width="420" height="420" hidden style="display:block;margin:0 auto;max-width:100%;touch-action:none;background:var(--paper);border:2px dashed var(--line);border-radius:18px"></canvas>
+<div class="opts" id="opts"></div>
+<div class="sch" id="sch" hidden></div>
+<p class="fb" id="fb" aria-live="polite"></p>
+</div>
+<div class="side">
+<h3 id="gt"></h3>
+<p id="gd"></p>
+<p id="sl">Сұрақ</p>
+<div class="prog"><span id="pr"></span></div>
+<p class="score" id="sc">0</p>
+<div class="row2"><button class="btn l" id="nx" type="button">Келесі</button><button class="btn l" id="rs" type="button">Басынан</button></div>
+<div class="row2" style="margin-top:10px"><button class="btn y" id="say" type="button" hidden>Тыңдау</button><button class="btn l" id="shw" type="button" hidden>Сөзін көрсету</button><button class="btn l" id="clr" type="button" hidden>Өшіру</button></div>
+<p id="voicenote" style="font-size:14px;color:var(--soft);margin-top:8px" hidden>Бұл құрылғыда қазақша дауыс жоқ, сондықтан сөзді ересек айтып береді.</p>
+</div>
+</div>
+</div>
+</div></section>
+
+<!-- ===== Оқу тренажері ===== -->
+<style>
+.rd{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px}
+.rtext{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 14px;font-family:Nunito,sans-serif;font-weight:800;font-size:clamp(20px,2.6vw,28px)}
+.cols span{padding:4px 0;border-bottom:1px dotted var(--line)}
+.rtext.txt{font-size:22px;line-height:1.8}
+.timer{font-family:Nunito,sans-serif;font-weight:900;font-size:64px;color:var(--ok);line-height:1}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.panel label{display:block;font-weight:700;margin:14px 0 6px}
+.panel input,.panel select{width:100%;min-height:46px;border:2px solid var(--line);border-radius:10px;padding:0 12px;background:var(--paper);color:var(--ink);font-size:16px}
+.chart{margin-top:18px}
+.bar{display:grid;grid-template-columns:5.5em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:14px;margin-bottom:6px}
+.bar div{height:16px;background:var(--tint);border-radius:4px;overflow:hidden}.bar div span{display:block;height:100%;background:var(--blue)}
+.bar b{text-align:right}
+@media(max-width:820px){.rd{grid-template-columns:1fr}.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section data-view="reading" hidden><div class="wrap">
+<h2>Бір минуттық оқу тренажері</h2>
+<p class="lead">Бала мәтінді дауыстап оқиды, ересек «Бастау» батырмасын басады. Бір минуттан кейін бала тоқтаған жерге дейінгі сөз санын жазып, сақтаңыз. Айына екі рет өлшесеңіз, графиктен баланың өсуін көресіз.</p>
+<div class="rd">
+<div>
+<div class="row2" style="margin-bottom:12px" id="rsets"></div>
+<div class="rtext" id="rtext"></div>
+</div>
+<div class="panel">
+<p class="timer" id="tm">60</p>
+<div class="row2" style="margin-top:12px"><button class="btn b" id="tgo" type="button">Бастау</button><button class="btn l" id="tst" type="button">Тоқтату</button></div>
+<label for="rname">Баланың аты</label>
+<input id="rname" autocomplete="off">
+<label for="rwords">1 минутта оқылған сөз саны</label>
+<input id="rwords" type="number" min="0" max="300" inputmode="numeric">
+<div class="row2" style="margin-top:14px"><button class="btn y" id="rsave" type="button">Нәтижені сақтау</button></div>
+<p id="rmsg" style="color:var(--soft);margin-top:10px;font-size:15px"></p>
+<div class="chart" id="chart"></div>
+</div>
+</div>
+</div></section>
+
+<!-- ===== Тексеру парағы ===== -->
+<style>
+.chk{display:grid;gap:8px;margin-bottom:20px}
+.chk label{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer}
+.chk input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--blue)}
+.chk small{display:block;color:var(--soft);font-size:14px}
+.res{border-radius:16px;padding:20px 22px;background:var(--tint);margin-top:8px}
+.res h3{font-size:22px;margin-bottom:6px}
+.gsel{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.gsel button{min-height:44px;padding:0 16px;border-radius:12px;border:2px solid var(--blue);background:transparent;color:var(--ink);font-weight:700}
+.gsel button[aria-pressed=true]{background:var(--blue);color:#fff}
+</style>
+<section data-view="check" hidden><div class="wrap">
+<h2>Тексеру парағы: баламды логопедке көрсету керек пе?</h2>
+<p class="lead">Сыныпты таңдап, балаңызда <b>жиі және тұрақты</b> байқалатын белгілерді белгілеңіз. Бұл диагноз емес: парақ тек назар аудару керек пе, жоқ па, соны көрсетеді.</p>
+<div class="gsel" id="gsel"></div>
+<div class="chk" id="chk"></div>
+<div class="res" id="res" aria-live="polite"></div>
+</div></section>
+
+<!-- ===== Сабақтар ===== -->
+<style>
+.tl{display:flex;border-radius:14px;overflow:hidden;min-height:84px;margin-bottom:28px}
+.tl div{padding:12px;color:#1B2A4A;display:flex;flex-direction:column;justify-content:space-between}
+.tl b{font-family:Nunito,sans-serif;font-size:17px}.tl span{font-size:14px}
+.flt{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.flt input{flex:1 1 240px;min-height:46px;border:2px solid var(--line);border-radius:10px;padding:0 12px;background:var(--card);color:var(--ink);font-size:16px}
+.flt select{min-height:46px;border:2px solid var(--line);border-radius:10px;padding:0 10px;background:var(--card);color:var(--ink);font-size:16px}
+.ls{display:grid;gap:6px}
+.li{display:grid;grid-template-columns:3em minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.li b{font-family:Nunito,sans-serif;font-size:20px;color:var(--ok)}
+.li small{color:var(--soft);white-space:nowrap}
+.mins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:14px}
+.min{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.min h3{font-size:18px;margin-bottom:6px}.min p{color:var(--soft)}.min small{display:block;margin-top:8px;color:var(--ok);font-weight:700}
+@media(max-width:760px){.tl{flex-direction:column}.tl div{flex:none!important;flex-direction:row}.li{grid-template-columns:2.4em minmax(0,1fr)}.li small{grid-column:2}}
+</style>
+<section data-view="lessons" hidden><div class="wrap">
+<h2>Сабақтар: 39 сабақ, әрқайсысы 30 минут</h2>
+<p class="lead">Барлық сабақ бірдей алты кезеңмен өтеді. 40 минуттық сабақтың қалған 10 минутын қайталауға немесе осы сайттағы ойындарға беруге болады.</p>
+<div class="tl" id="tl"></div>
+<div class="min" style="margin-bottom:22px;border-color:var(--blue)"><h3>0-қадам. Әліпбиге дейін (дәптердің 20–27-беттері)</h3><p>Әріп танымайтын, әлі оқи алмайтын балаларға. Нұсқауды ересек оқиды, бала тыңдайды, айтады, бояйды. Бес қадам: 1) Тыңдаймыз; 2) Буындар; 3) Бірінші дыбыс; 4) Дыбыс пен әріп (А, О, Ұ, Ә, Е, Ү); 5) Қол мен көз. Соңында «Келесі қадамға дайынбыз ба?» парағы бар: көп бөлігі «+» болса, 1-модульге өтеді.</p><small><a href="#games">Суретті ойындар →</a></small></div>
+<div class="flt"><input id="lq" placeholder="Іздеу: мысалы, қ мен к" autocomplete="off" aria-label="Сабақты іздеу"><select id="lm" aria-label="Модуль"></select></div>
+<div class="ls" id="ls"></div>
+<h2 style="margin-top:48px">Логопедиялық минут: сабақ басында 5 минут</h2>
+<p class="lead">Бастауыш сынып мұғалімі қазақ тілі немесе әдебиеттік оқу сабағында өткізе алады.</p>
+<div class="mins" id="mins"></div>
+</div></section>
+
+<!-- ===== Ата-анаға ===== -->
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.tips{display:grid;gap:10px}
+.tip{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.tip b{flex:none;width:38px;height:38px;border-radius:50%;background:var(--sun);color:#1B2A4A;display:grid;place-items:center;font-family:Nunito,sans-serif}
+.tip p{color:var(--soft)}.tip strong{color:var(--ink);display:block;font-family:Nunito,sans-serif}
+.home-games{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.home-games h3{font-size:20px;margin-bottom:10px}
+.home-games dt{font-weight:700;margin-top:10px}.home-games dd{margin:2px 0 0;color:var(--soft)}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+<section data-view="parents" hidden><div class="wrap">
+<h2>Ата-анаға: күніне 10–15 минут жеткілікті</h2>
+<p class="lead">Үйдегі қысқа, бірақ тұрақты жаттығу мектептегі сабақтың нәтижесін бекітеді.</p>
+<div class="two">
+<div class="tips" id="tips"></div>
+<div class="home-games"><h3>Дәптерсіз ойындар: жолда, дүкенде, үйде</h3><dl id="hg"></dl></div>
+</div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--blue);color:#E6ECF7;padding:36px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{font-family:Nunito,sans-serif;font-size:18px;color:#fff;display:block}
+</style>
+<footer><div class="wrap">
+<div><b>Сауатты жазуға қадам</b><p>Бастауыш сынып оқушыларында дисграфия мен дислексияның алдын алу жүйесі</p></div>
+<div><b>Мұратбай А. М.</b><p>Логопед</p></div>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle=a=>{for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* ---------- навигация ---------- */
+const VIEWS=[['home','Басты бет'],['games','Ойындар'],['reading','Оқу тренажері'],['check','Тексеру парағы'],['lessons','Сабақтар'],['parents','Ата-анаға']];
+$('links').innerHTML=VIEWS.map(v=>`<a href="#${v[0]}">${v[1]}</a>`).join('');
+function route(){let h=location.hash.slice(1);if(!VIEWS.some(v=>v[0]===h))h='home';
+ document.querySelectorAll('[data-view]').forEach(e=>e.hidden=e.dataset.view!==h);
+ document.querySelectorAll('#links a').forEach(a=>a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(h==='games')showHub();window.scrollTo(0,0)}
+addEventListener('hashchange',route);
+
+/* ---------- модульдер ---------- */
+const M=[['1-модуль','Дыбыстар әлемі',14,'Фонематикалық қабылдау: үндестік заңы, а–ә, о–ө, ұ–ү, ы–і, қ–к, ғ–г, б–п, д–т, с–ш, з–ж, н–ң, р–л.'],
+['2-модуль','Сөз құрастырамыз',6,'Тілдік талдау: сөйлем мен сөз шекарасы, шылаулар, буын, тасымал, дыбыстық талдау, ребус.'],
+['3-модуль','Әріп іздеушілер',7,'Көру-кеңістіктік қабылдау: оң мен сол, графикалық диктант, ұқсас және айналы әріптер, көру есі.'],
+['4-модуль','Сөз сиқыры',5,'Грамматика: көптік, септік, тәуелдік жалғаулары, түбір мен жұрнақ, сөйлем мен мәтін құрау.'],
+['5-модуль','Оқу шеберханасы',7,'Оқу техникасы мен түсіну: буын кестелері, Шульте кестелері, болжап оқу, мәтінмен жұмыс.']];
+$('mods').innerHTML=`<div class="mrow" style="border-color:var(--blue)"><div><small>0-қадам · әріп танымайтындарға</small><h3>Әліпбиге дейін</h3></div><p>Оқу мен жазуды талап етпейді: тыңдау, буын, бірінші дыбыс, алғашқы әріптер, қол мен көз. Сайттағы суретті ойындар осы қадамға арналған. <a href="#games">Ойындарға →</a></p></div>`+M.map(m=>`<div class="mrow"><div><small>${m[0]} · ${m[2]} сабақ</small><h3>${m[1]}</h3><div class="mbar"><span style="width:${m[2]/14*100}%"></span></div></div><p>${m[3]}</p></div>`).join('');
+
+/* ---------- ойындар ---------- */
+const G=[
+{id:'vow',mod:'1-модуль',t:'Жуан ба, жіңішке ме?',d:'Сөзді дауыстап айт. Ондағы дауысты дыбыстар жуан ба, әлде жіңішке ме?',q:'Бұл сөз қандай?',
+ items:[['бала','жуан'],['мектеп','жіңішке'],['қала','жуан'],['кеме','жіңішке'],['құс','жуан'],['гүл','жіңішке'],['тау','жуан'],['үй','жіңішке'],['ана','жуан'],['әже','жіңішке'],['қой','жуан'],['көл','жіңішке'],['орман','жуан'],['кірпі','жіңішке']],opts:['жуан','жіңішке']},
+{id:'vpair',mod:'1-модуль',t:'Қай дауысты?',d:'Сөзді айтып көр. Бос орынға қай дауысты дыбыс келеді?',q:'Бос орынға қай әріп керек?',
+ items:[['қ_с','ұ','ү'],['г_л','ү','ұ'],['к_л','ө','о'],['_й','ү','ұ'],['т_лкі','ү','ұ'],['б_ла','а','ә'],['с_біз','ә','а'],['_ке','ә','а'],['т_у','а','ә'],['к_з','ө','о'],['қ_з','ы','і'],['б_р','і','ы'],['д_п','о','ө']],blank:true},
+{id:'cpair',mod:'1-модуль',t:'Қай дауыссыз?',d:'Сөзді дауыстап айт. Бос орынға қай әріп келеді?',q:'Бос орынға қай әріп керек?',
+ items:[['_оян','қ','к'],['_есе','к','қ'],['_ітап','к','қ'],['са_ат','ғ','г'],['_үл','г','ғ'],['_ақа','б','п'],['_іл','п','б'],['_ау','т','д'],['_оп','д','т'],['_ана','ш','с'],['_әбіз','с','ш'],['та_','ң','н'],['қа_','з','ж'],['_ылан','ж','з']],blank:true},
+{id:'syl',mod:'2-модуль',t:'Буынды сана',d:'Сөзді буынға бөліп, әр буынға алақан соқ. Нешеу шықты?',q:'Неше буын бар?',
+ items:[['алма','2'],['ит','1'],['мектеп','2'],['қарындаш','3'],['күн','1'],['балапан','3'],['кітап','2'],['көбелек','3'],['бала','2'],['жапырақ','3'],['доп','1'],['құмырсқа','3']],opts:['1','2','3']},
+{id:'build',mod:'2-модуль',t:'Шашылған буындар',d:'Буындарды дұрыс ретпен бас та, сөзді құрастыр.',q:'Буындардан сөз құра',build:true,
+ items:[['ба','ла'],['қа','лам'],['мек','теп'],['кі','тап'],['ба','ла','пан'],['кө','бе','лек'],['қа','рын','даш'],['жа','пы','рақ'],['сә','біз'],['дом','бы','ра'],['ой','ын','шық'],['ал','ма']]},
+{id:'sent',mod:'2-модуль',t:'Сөйлемде неше сөз?',d:'Сөйлемді оқы. Әр сөзге бір саусақ бүк. Шылау да – жеке сөз!',q:'Неше сөз бар?',sent:true,
+ items:[['Күн шықты.','2'],['Ақ қар жауды.','3'],['Әсел гүлге су құйды.','4'],['Біз саябақта доп ойнадық.','4'],['Арман мен Дана кітап оқыды.','5'],['Мен де бардым.','3'],['Құс ағашқа ұшты.','3'],['Әжем бізге дәмді бауырсақ пісірді.','5']],opts:['2','3','4','5']},
+{id:'mirror',mod:'3-модуль',t:'Айна әріп',d:'Төрт әріптің үшеуі айнадағыдай теріс жазылған. Дұрысын тап.',q:'Қай әріп дұрыс жазылған?',mirror:true,
+ items:['Е','З','Б','Р','К','Г','Ғ','Қ','Ж','Ә']},
+{id:'plural',mod:'4-модуль',t:'Көп болса',d:'Көптік жалғауын таңда: сөз жуан ба, жіңішке ме, соңғы дыбысы қандай?',q:'Қай жалғау дұрыс?',
+ items:[['бала','лар'],['үй','лер'],['гүл','дер'],['қалам','дар'],['кітап','тар'],['тау','лар'],['мектеп','тер'],['қыз','дар'],['көл','дер'],['тіс','тер'],['кесе','лер'],['ағаш','тар']],opts:['лар','лер','дар','дер','тар','тер']},
+{id:'schulte',mod:'5-модуль',t:'Шульте кестесі',d:'Көзіңді кестенің ортасына қада. Сандарды 1-ден 25-ке дейін ретімен тап та бас. Ертең қайталап, уақытыңды салыстыр.',q:'',schulte:true}
+];
+
+const IC={"алма": "<path d=\"M50 30 C35 18 14 26 16 50 C18 74 34 90 50 84 C66 90 82 74 84 50 C86 26 65 18 50 30Z\" fill=\"#F2564B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M50 30 C50 22 52 14 56 10\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M54 20 C62 10 74 12 76 16 C70 24 60 24 54 20Z\" fill=\"#7CC45B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M28 44 C28 38 32 34 36 33\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".7\"/>", "ара": "<ellipse cx=\"38\" cy=\"32\" rx=\"14\" ry=\"10\" fill=\"#DDF1FB\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\".95\" transform=\"rotate(-25 38 32)\"/><ellipse cx=\"60\" cy=\"30\" rx=\"14\" ry=\"10\" fill=\"#DDF1FB\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"  transform=\"rotate(25 60 30)\"/>\n<ellipse cx=\"50\" cy=\"58\" rx=\"28\" ry=\"20\" fill=\"#F6C93C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M40 39 Q44 58 40 77 M56 39 Q60 58 56 77\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"7\"/>\n<path d=\"M78 58 L88 58\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"28\" cy=\"54\" r=\"3\" fill=\"#2E3047\"/><circle cx=\"29\" cy=\"53\" r=\"1\" fill=\"#fff\"/><path d=\"M24 38 L20 28 M30 38 L30 28\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>", "әтеш": "<path d=\"M22 66 C14 54 12 36 22 26 C24 40 30 46 36 46\" fill=\"#4F7FD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M24 70 C16 62 12 50 16 40 C22 52 30 56 36 56\" fill=\"#F6B73C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M30 52 C30 42 40 38 50 42 L56 30 C58 22 68 20 72 26 C76 32 74 40 70 46 C74 64 64 82 46 82 C34 82 28 70 30 52Z\" fill=\"#E8734A\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M60 22 C58 12 64 8 66 14 C68 8 74 10 72 18Z\" fill=\"#F2564B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M74 30 L82 33 L74 36Z\" fill=\"#F6B73C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"66\" cy=\"30\" r=\"2.6\" fill=\"#2E3047\"/><circle cx=\"67\" cy=\"29\" r=\"1\" fill=\"#fff\"/>\n<path d=\"M70 38 C74 42 74 48 70 48 C68 46 68 40 70 38Z\" fill=\"#F2564B\"/><path d=\"M44 82 L42 92 M54 82 L56 92\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>", "ағаш": "<rect x=\"44\" y=\"58\" width=\"12\" height=\"30\" fill=\"#9C6B43\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M50 10 C30 10 22 26 26 36 C14 40 16 60 30 62 C36 70 64 70 70 62 C84 60 86 40 74 36 C78 26 70 10 50 10Z\" fill=\"#6CBF5A\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<circle cx=\"38\" cy=\"34\" r=\"4\" fill=\"#F2564B\"/><circle cx=\"60\" cy=\"28\" r=\"4\" fill=\"#F2564B\"/><circle cx=\"62\" cy=\"50\" r=\"4\" fill=\"#F2564B\"/>", "балық": "<path d=\"M14 50 C26 30 52 26 70 40 L86 28 L84 50 L86 72 L70 60 C52 74 26 70 14 50Z\" fill=\"#4FA3E8\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M40 34 C44 40 44 60 40 66\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"27\" cy=\"46\" r=\"3.2\" fill=\"#2E3047\"/><circle cx=\"28\" cy=\"45\" r=\"1\" fill=\"#fff\"/><path d=\"M50 40 Q58 50 50 60\" fill=\"none\" stroke=\"#2E6FB8\" stroke-width=\"2.5\"/>\n<path d=\"M18 52 Q22 55 26 53\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "бақа": "<ellipse cx=\"50\" cy=\"62\" rx=\"32\" ry=\"22\" fill=\"#7CC45B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"34\" cy=\"38\" r=\"11\" fill=\"#7CC45B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"66\" cy=\"38\" r=\"11\" fill=\"#7CC45B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<circle cx=\"34\" cy=\"37\" r=\"6\" fill=\"#fff\" stroke=\"#2E3047\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"37\" r=\"6\" fill=\"#fff\" stroke=\"#2E3047\" stroke-width=\"2\"/>\n<circle cx=\"35\" cy=\"38\" r=\"3\" fill=\"#2E3047\"/><circle cx=\"65\" cy=\"38\" r=\"3\" fill=\"#2E3047\"/><path d=\"M32 62 Q50 76 68 62\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"28\" cy=\"58\" r=\"3.5\" fill=\"#F4B6C2\"/><circle cx=\"72\" cy=\"58\" r=\"3.5\" fill=\"#F4B6C2\"/>", "доп": "<circle cx=\"50\" cy=\"50\" r=\"36\" fill=\"#F6B73C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M14 50 C30 40 70 40 86 50\" fill=\"none\" stroke=\"#4F7FD6\" stroke-width=\"8\"/>\n<path d=\"M50 14 C40 30 40 70 50 86\" fill=\"none\" stroke=\"#F2564B\" stroke-width=\"8\"/><circle cx=\"50\" cy=\"50\" r=\"36\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\"/>\n<path d=\"M30 28 C34 24 38 22 42 21\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\" opacity=\".8\"/>", "домбыра": "<path d=\"M30 78 C14 62 22 40 40 42 C46 44 50 48 54 52 L82 12 L88 16 L60 58 C64 62 66 68 64 74 C58 90 40 90 30 78Z\" fill=\"#C9864B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<circle cx=\"40\" cy=\"66\" r=\"6\" fill=\"#7A4A26\"/><path d=\"M42 72 L84 14 M46 74 L87 16\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"80\" y=\"8\" width=\"12\" height=\"8\" rx=\"2\" fill=\"#7A4A26\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "қоян": "<path d=\"M38 40 C30 20 32 4 38 6 C46 8 46 26 46 38Z\" fill=\"#F1F1F5\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M62 40 C70 20 68 4 62 6 C54 8 54 26 54 38Z\" fill=\"#F1F1F5\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M39 32 C36 20 37 12 39 12 M61 32 C64 20 63 12 61 12\" stroke=\"#F4B6C2\" stroke-width=\"4\" fill=\"none\"/>\n<circle cx=\"50\" cy=\"60\" r=\"24\" fill=\"#F1F1F5\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"41\" cy=\"56\" r=\"3.2\" fill=\"#2E3047\"/><circle cx=\"42\" cy=\"55\" r=\"1\" fill=\"#fff\"/><circle cx=\"59\" cy=\"56\" r=\"3.2\" fill=\"#2E3047\"/><circle cx=\"60\" cy=\"55\" r=\"1\" fill=\"#fff\"/>\n<path d=\"M46 64 L54 64 L50 68Z\" fill=\"#E9787A\" stroke=\"#2E3047\" stroke-width=\"2\"/><path d=\"M50 68 L50 72 M44 74 Q50 78 56 74\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"36\" cy=\"66\" r=\"4\" fill=\"#F4B6C2\"/><circle cx=\"64\" cy=\"66\" r=\"4\" fill=\"#F4B6C2\"/>", "кесе": "<path d=\"M18 38 L82 38 C82 64 70 80 50 80 C30 80 18 64 18 38Z\" fill=\"#5DA9E9\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><ellipse cx=\"50\" cy=\"38\" rx=\"32\" ry=\"7\" fill=\"#C9E3F7\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M28 54 l6 -5 l6 5 l6 -5 l6 5 l6 -5 l6 5 l6 -5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"/>\n<ellipse cx=\"50\" cy=\"84\" rx=\"20\" ry=\"4\" fill=\"#3B7FC0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M44 28 C40 22 48 18 44 12 M56 28 C52 22 60 18 56 12\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>", "кітап": "<path d=\"M12 24 C26 18 40 20 50 28 C60 20 74 18 88 24 L88 80 C74 74 60 76 50 84 C40 76 26 74 12 80Z\" fill=\"#FFFDF6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M50 28 L50 84\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M20 36 C28 33 36 33 42 36 M20 46 C28 43 36 43 42 46 M20 56 C28 53 36 53 42 56 M58 36 C64 33 72 33 80 36 M58 46 C64 43 72 43 80 46\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M12 80 L12 86 C26 80 40 82 50 90 C60 82 74 80 88 86 L88 80\" fill=\"#4F7FD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "қаз": "<path d=\"M16 62 C16 52 26 48 38 50 L58 50 C60 40 62 28 60 22 C58 12 68 8 74 14 C78 18 78 26 72 30 C70 40 72 50 74 58 C76 72 62 82 44 82 C26 82 16 74 16 62Z\" fill=\"#FFFDF6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M74 16 L88 20 L74 24Z\" fill=\"#F29A3C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"70\" cy=\"17\" r=\"2.6\" fill=\"#2E3047\"/><circle cx=\"71\" cy=\"16\" r=\"1\" fill=\"#fff\"/><path d=\"M30 60 C40 56 54 58 58 66 C46 72 36 68 30 60Z\" fill=\"#E8ECF4\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "мысық": "<path d=\"M26 40 L22 14 L42 28 Q50 26 58 28 L78 14 L74 40 C82 52 78 76 50 78 C22 76 18 52 26 40Z\" fill=\"#F3A64A\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M27 20 L36 27 M73 20 L64 27\" stroke=\"#F7C9A6\" stroke-width=\"4\"/><circle cx=\"39\" cy=\"48\" r=\"3.2\" fill=\"#2E3047\"/><circle cx=\"40\" cy=\"47\" r=\"1\" fill=\"#fff\"/><circle cx=\"61\" cy=\"48\" r=\"3.2\" fill=\"#2E3047\"/><circle cx=\"62\" cy=\"47\" r=\"1\" fill=\"#fff\"/>\n<path d=\"M46 58 L54 58 L50 63Z\" fill=\"#E9787A\" stroke=\"#2E3047\" stroke-width=\"2\"/><path d=\"M50 63 Q44 69 40 65 M50 63 Q56 69 60 65\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M30 58 L14 55 M30 62 L14 64 M70 58 L86 55 M70 62 L86 64\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>", "сағат": "<circle cx=\"50\" cy=\"52\" r=\"34\" fill=\"#FFFDF6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"50\" cy=\"52\" r=\"34\" fill=\"none\" stroke=\"#4F7FD6\" stroke-width=\"6\"/>\n<circle cx=\"76.0\" cy=\"52.0\" r=\"2\" fill=\"#2E3047\"/><circle cx=\"72.5\" cy=\"65.0\" r=\"2\" fill=\"#2E3047\"/><circle cx=\"63.0\" cy=\"74.5\" r=\"2\" fill=\"#2E3047\"/><circle cx=\"50.0\" cy=\"78.0\" r=\"2\" fill=\"#2E3047\"/><circle cx=\"37.0\" cy=\"74.5\" r=\"2\" fill=\"#2E3047\"/><circle cx=\"27.5\" cy=\"65.0\" r=\"2\" fill=\"#2E3047\"/><circle cx=\"24.0\" cy=\"52.0\" r=\"2\" fill=\"#2E3047\"/><circle cx=\"27.5\" cy=\"39.0\" r=\"2\" fill=\"#2E3047\"/><circle cx=\"37.0\" cy=\"29.5\" r=\"2\" fill=\"#2E3047\"/><circle cx=\"50.0\" cy=\"26.0\" r=\"2\" fill=\"#2E3047\"/><circle cx=\"63.0\" cy=\"29.5\" r=\"2\" fill=\"#2E3047\"/><circle cx=\"72.5\" cy=\"39.0\" r=\"2\" fill=\"#2E3047\"/><path d=\"M50 52 L50 32 M50 52 L64 58\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"50\" cy=\"52\" r=\"3\" fill=\"#2E3047\"/><rect x=\"44\" y=\"10\" width=\"12\" height=\"8\" rx=\"2\" fill=\"#4F7FD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "шар": "<path d=\"M50 70 C68 62 76 44 74 30 C72 16 62 8 50 8 C38 8 28 16 26 30 C24 44 32 62 50 70Z\" fill=\"#4F7FD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M45 70 L55 70 L50 76Z\" fill=\"#4F7FD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M50 76 C44 82 56 86 50 94\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36 24 C38 18 42 16 46 15\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\" opacity=\".8\"/>", "шана": "<path d=\"M18 70 L76 70 C86 70 90 64 88 58\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"  stroke-width=\"4\"/>\n<rect x=\"22\" y=\"46\" width=\"56\" height=\"12\" rx=\"3\" fill=\"#E8734A\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M30 58 L30 70 M50 58 L50 70 M70 58 L70 70\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M22 46 C20 40 16 38 12 40\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "тышқан": "<path d=\"M20 70 C18 50 36 38 56 40 C72 42 84 56 86 70Z\" fill=\"#B5B8C6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<circle cx=\"44\" cy=\"38\" r=\"11\" fill=\"#B5B8C6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"44\" cy=\"38\" r=\"5\" fill=\"#F4B6C2\"/>\n<circle cx=\"74\" cy=\"58\" r=\"3\" fill=\"#2E3047\"/><circle cx=\"75\" cy=\"57\" r=\"1\" fill=\"#fff\"/><circle cx=\"87\" cy=\"68\" r=\"3\" fill=\"#E9787A\"/><path d=\"M20 70 C6 70 6 84 18 86 C26 88 30 82 30 82\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M80 64 L92 60 M80 66 L92 68\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>", "үй": "<path d=\"M18 46 L50 18 L82 46Z\" fill=\"#E8734A\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"24\" y=\"46\" width=\"52\" height=\"40\" fill=\"#F6D9A8\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"44\" y=\"62\" width=\"14\" height=\"24\" fill=\"#9C6B43\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"30\" y=\"54\" width=\"10\" height=\"10\" fill=\"#9FD3F2\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"62\" y=\"54\" width=\"10\" height=\"10\" fill=\"#9FD3F2\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"64\" y=\"22\" width=\"8\" height=\"14\" fill=\"#B0503A\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "үкі": "<path d=\"M24 34 L20 14 L38 26Z M76 34 L80 14 L62 26Z\" fill=\"#6E5BD0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M50 18 C26 18 18 38 18 56 C18 78 32 92 50 92 C68 92 82 78 82 56 C82 38 74 18 50 18Z\" fill=\"#6E5BD0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M50 50 C36 50 30 62 30 72 C30 84 40 90 50 90 C60 90 70 84 70 72 C70 62 64 50 50 50Z\" fill=\"#FFE8B8\"/>\n<path d=\"M40 66 q4 4 8 0 M52 66 q4 4 8 0 M44 76 q4 4 8 0 M56 76 q4 4 8 0\" fill=\"none\" stroke=\"#D9B27A\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<circle cx=\"37\" cy=\"40\" r=\"12\" fill=\"#fff\" stroke=\"#2E3047\" stroke-width=\"3\"/><circle cx=\"63\" cy=\"40\" r=\"12\" fill=\"#fff\" stroke=\"#2E3047\" stroke-width=\"3\"/>\n<circle cx=\"39\" cy=\"41\" r=\"6\" fill=\"#2E3047\"/><circle cx=\"61\" cy=\"41\" r=\"6\" fill=\"#2E3047\"/><circle cx=\"41\" cy=\"38\" r=\"2\" fill=\"#fff\"/><circle cx=\"63\" cy=\"38\" r=\"2\" fill=\"#fff\"/>\n<path d=\"M45 50 L55 50 L50 58Z\" fill=\"#F6B73C\" stroke=\"#2E3047\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<path d=\"M22 58 C12 64 10 78 18 84 C24 78 26 68 26 60Z\" fill=\"#6E5BD0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M80 60 C92 52 98 40 94 34 C86 38 80 48 76 56Z\" fill=\"#6E5BD0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M40 92 l-3 5 M44 92 l0 5 M56 92 l0 5 M60 92 l3 5\" stroke=\"#F6B73C\" stroke-width=\"3\" stroke-linecap=\"round\"/>", "ұшақ": "<path d=\"M10 52 C10 44 20 42 30 42 L78 42 C88 42 94 48 92 52 C90 58 84 60 78 60 L30 60 C20 60 10 58 10 52Z\" fill=\"#EAF0FA\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M44 42 L56 16 L66 16 L62 42Z\" fill=\"#4F7FD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M44 60 L56 84 L66 84 L62 60Z\" fill=\"#4F7FD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M14 44 L8 30 L18 30 L26 42Z\" fill=\"#4F7FD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<circle cx=\"74\" cy=\"50\" r=\"3\" fill=\"#4F7FD6\"/><circle cx=\"64\" cy=\"50\" r=\"3\" fill=\"#4F7FD6\"/><circle cx=\"54\" cy=\"50\" r=\"3\" fill=\"#4F7FD6\"/>", "гүл": "<path d=\"M50 56 C50 70 48 80 50 92\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"  stroke=\"#4F9A45\"/><path d=\"M50 78 C38 70 30 74 30 74 C36 84 46 82 50 78Z\" fill=\"#7CC45B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<ellipse cx=\"50\" cy=\"22\" rx=\"10\" ry=\"15\" fill=\"#F589B0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"  transform=\"rotate(0 50 38)\"/><ellipse cx=\"50\" cy=\"22\" rx=\"10\" ry=\"15\" fill=\"#F589B0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"  transform=\"rotate(60 50 38)\"/><ellipse cx=\"50\" cy=\"22\" rx=\"10\" ry=\"15\" fill=\"#F589B0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"  transform=\"rotate(120 50 38)\"/><ellipse cx=\"50\" cy=\"22\" rx=\"10\" ry=\"15\" fill=\"#F589B0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"  transform=\"rotate(180 50 38)\"/><ellipse cx=\"50\" cy=\"22\" rx=\"10\" ry=\"15\" fill=\"#F589B0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"  transform=\"rotate(240 50 38)\"/><ellipse cx=\"50\" cy=\"22\" rx=\"10\" ry=\"15\" fill=\"#F589B0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"  transform=\"rotate(300 50 38)\"/><circle cx=\"50\" cy=\"38\" r=\"10\" fill=\"#FFD23F\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "жүзім": "<path d=\"M50 20 L52 8\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M52 14 C60 6 72 8 74 12 C68 18 58 18 52 14Z\" fill=\"#7CC45B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<circle cx=\"36\" cy=\"28\" r=\"9\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"52\" cy=\"26\" r=\"9\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"68\" cy=\"28\" r=\"9\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"44\" cy=\"42\" r=\"9\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"60\" cy=\"42\" r=\"9\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"36\" cy=\"56\" r=\"9\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"52\" cy=\"56\" r=\"9\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"68\" cy=\"54\" r=\"9\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"44\" cy=\"70\" r=\"9\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"60\" cy=\"70\" r=\"9\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"52\" cy=\"84\" r=\"9\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "көбелек": "<path d=\"M50 50 C36 20 10 22 14 42 C16 54 34 56 50 50Z\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M50 50 C64 20 90 22 86 42 C84 54 66 56 50 50Z\" fill=\"#8F6BD6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M50 52 C34 54 18 66 26 78 C34 86 46 72 50 56Z\" fill=\"#F6B73C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M50 52 C66 54 82 66 74 78 C66 86 54 72 50 56Z\" fill=\"#F6B73C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<circle cx=\"28\" cy=\"38\" r=\"5\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"72\" cy=\"38\" r=\"5\" fill=\"#fff\" opacity=\".85\"/>\n<ellipse cx=\"50\" cy=\"54\" rx=\"4.5\" ry=\"20\" fill=\"#4A4D63\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M48 36 L40 20 M52 36 L60 20\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"20\" r=\"2.5\" fill=\"#2E3047\"/><circle cx=\"60\" cy=\"20\" r=\"2.5\" fill=\"#2E3047\"/>", "піл": "<path d=\"M20 70 L20 44 C20 28 34 22 50 22 C66 22 80 30 80 46 L80 70 L70 70 L70 60 L58 60 L58 70 L48 70 L48 60 L30 60 L30 70Z\" fill=\"#A9B6CC\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M80 46 C88 50 90 62 86 74 C84 80 90 84 94 80\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"13\" stroke-linecap=\"round\"/>\n<path d=\"M80 46 C88 50 90 62 86 74 C84 80 90 84 94 80\" fill=\"none\" stroke=\"#A9B6CC\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n<path d=\"M54 30 C46 34 46 50 58 52 C68 52 70 38 64 32Z\" fill=\"#C3CDDD\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"74\" cy=\"40\" r=\"2.8\" fill=\"#2E3047\"/><circle cx=\"75\" cy=\"39\" r=\"1\" fill=\"#fff\"/><path d=\"M20 50 L12 56\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "түлкі": "<path d=\"M20 22 L36 36 L64 36 L80 22 L78 50 C74 66 62 78 50 84 C38 78 26 66 22 50Z\" fill=\"#F08A3C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M26 30 L33 37 M74 30 L67 37\" stroke=\"#FBD9B8\" stroke-width=\"4\"/>\n<path d=\"M30 54 C38 58 44 62 50 84 C56 62 62 58 70 54 C64 66 58 74 50 84 C42 74 36 66 30 54Z\" fill=\"#FFF6EC\" stroke=\"#2E3047\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<circle cx=\"39\" cy=\"50\" r=\"3.2\" fill=\"#2E3047\"/><circle cx=\"40\" cy=\"49\" r=\"1\" fill=\"#fff\"/><circle cx=\"61\" cy=\"50\" r=\"3.2\" fill=\"#2E3047\"/><circle cx=\"62\" cy=\"49\" r=\"1\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"78\" rx=\"4.5\" ry=\"3.5\" fill=\"#2E3047\"/>", "ине": "<path d=\"M20 86 L80 14\" stroke=\"#2E3047\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M20 86 L80 14\" stroke=\"#C7CCD8\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n<ellipse cx=\"74\" cy=\"21\" rx=\"2\" ry=\"4.5\" fill=\"#fff\" stroke=\"#2E3047\" stroke-width=\"1.6\" transform=\"rotate(40 74 21)\"/>\n<path d=\"M74 21 C88 30 70 50 84 64 C92 72 80 84 70 80\" fill=\"none\" stroke=\"#F2564B\" stroke-width=\"2.5\"/>", "ит": "<path d=\"M30 34 C32 22 68 22 70 34 C78 44 76 74 50 78 C24 74 22 44 30 34Z\" fill=\"#D9A574\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M30 34 C20 30 14 42 16 58 C18 66 26 64 28 56Z\" fill=\"#8A5A3B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M70 34 C80 30 86 42 84 58 C82 66 74 64 72 56Z\" fill=\"#8A5A3B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<circle cx=\"41\" cy=\"46\" r=\"3.2\" fill=\"#2E3047\"/><circle cx=\"42\" cy=\"45\" r=\"1\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\"3.2\" fill=\"#2E3047\"/><circle cx=\"60\" cy=\"45\" r=\"1\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"60\" rx=\"7\" ry=\"5\" fill=\"#2E3047\"/><path d=\"M50 65 L50 70 M42 70 Q50 76 58 70\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>", "күн": "<path d=\"M50 50 L94.0 50.0\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 50 L88.1 72.0\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 50 L72.0 88.1\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 50 L50.0 94.0\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 50 L28.0 88.1\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 50 L11.9 72.0\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 50 L6.0 50.0\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 50 L11.9 28.0\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 50 L28.0 11.9\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 50 L50.0 6.0\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 50 L72.0 11.9\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 50 L88.1 28.0\" stroke=\"#F6B73C\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"50\" r=\"24\" fill=\"#FFD23F\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"42\" cy=\"47\" r=\"2.6\" fill=\"#2E3047\"/><circle cx=\"43\" cy=\"46\" r=\"1\" fill=\"#fff\"/><circle cx=\"58\" cy=\"47\" r=\"2.6\" fill=\"#2E3047\"/><circle cx=\"59\" cy=\"46\" r=\"1\" fill=\"#fff\"/><path d=\"M42 57 Q50 64 58 57\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"37\" cy=\"55\" r=\"3\" fill=\"#F7A07A\"/><circle cx=\"63\" cy=\"55\" r=\"3\" fill=\"#F7A07A\"/>", "айна": "<ellipse cx=\"50\" cy=\"40\" rx=\"28\" ry=\"32\" fill=\"#F589B0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><ellipse cx=\"50\" cy=\"40\" rx=\"20\" ry=\"24\" fill=\"#DDF1FB\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M38 28 L46 22 M38 40 L54 24\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"44\" y=\"70\" width=\"12\" height=\"22\" rx=\"4\" fill=\"#F589B0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "жұлдыз": "<path d=\"M50 10 L61 37 L90 38 L67 56 L76 85 L50 68 L24 85 L33 56 L10 38 L39 37Z\" fill=\"#FFD23F\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M50 24 L56 40\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\" opacity=\".8\"/>", "сәбіз": "<path d=\"M30 30 C46 22 60 34 58 44 L22 88 C18 92 14 88 16 84Z\" fill=\"#F29A3C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M34 52 L42 54 M28 64 L36 66 M24 76 L30 77\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M52 30 C54 16 64 10 70 10 C68 20 62 28 56 34Z M56 34 C66 26 78 26 86 30 C78 38 66 40 58 38Z\" fill=\"#7CC45B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />", "етік": "<path d=\"M30 12 L58 12 L58 60 L84 64 C92 66 94 76 88 80 L30 80Z\" fill=\"#9C6B43\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"28\" y=\"80\" width=\"64\" height=\"8\" rx=\"2\" fill=\"#4A4D63\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M30 22 L58 22\" stroke=\"#C9864B\" stroke-width=\"4\"/>", "ою": "<path d=\"M50 50 C50 30 70 26 74 38 C78 50 64 54 60 46 M50 50 C50 30 30 26 26 38 C22 50 36 54 40 46 M50 50 C50 70 70 74 74 62 C78 50 64 46 60 54 M50 50 C50 70 30 74 26 62 C22 50 36 46 40 54\"\n fill=\"none\" stroke=\"#C2610C\" stroke-width=\"6\" stroke-linecap=\"round\"/>", "тиін": "<path d=\"M58 82 C88 82 92 50 80 34 C70 20 54 24 56 40 C58 52 74 52 72 64 C70 74 62 76 58 82Z\" fill=\"#D97F3C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M30 84 C24 70 28 52 40 48 C52 46 58 58 58 70 C58 80 50 86 40 86Z\" fill=\"#E99A55\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"38\" cy=\"38\" r=\"14\" fill=\"#E99A55\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M30 28 L28 16 L38 24Z\" fill=\"#E99A55\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"34\" cy=\"36\" r=\"2.6\" fill=\"#2E3047\"/><circle cx=\"35\" cy=\"35\" r=\"1\" fill=\"#fff\"/><circle cx=\"25\" cy=\"42\" r=\"2.5\" fill=\"#2E3047\"/><ellipse cx=\"44\" cy=\"70\" rx=\"8\" ry=\"10\" fill=\"#FBE0C2\"/>", "нан": "<path d=\"M10 62 C10 40 30 30 50 30 C70 30 90 40 90 62 C90 72 80 76 50 76 C20 76 10 72 10 62Z\" fill=\"#E2A55B\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M28 46 L36 56 M44 42 L52 54 M60 42 L68 54\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M18 66 C30 70 70 70 82 66\" fill=\"none\" stroke=\"#B9782E\" stroke-width=\"3\"/>", "шырша": "<rect x=\"45\" y=\"76\" width=\"10\" height=\"14\" fill=\"#9C6B43\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M50 8 L68 34 L60 34 L76 56 L66 56 L84 78 L16 78 L34 56 L24 56 L40 34 L32 34Z\" fill=\"#3E9E6E\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<circle cx=\"44\" cy=\"46\" r=\"3\" fill=\"#FFD23F\"/><circle cx=\"58\" cy=\"62\" r=\"3\" fill=\"#F2564B\"/><circle cx=\"38\" cy=\"68\" r=\"3\" fill=\"#5DA9E9\"/>", "қасық": "<ellipse cx=\"34\" cy=\"30\" rx=\"14\" ry=\"20\" fill=\"#C7CCD8\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"  transform=\"rotate(-40 34 30)\"/>\n<path d=\"M44 42 L84 86\" stroke=\"#2E3047\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M44 42 L84 86\" stroke=\"#C7CCD8\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n<ellipse cx=\"30\" cy=\"26\" rx=\"5\" ry=\"9\" fill=\"#fff\" opacity=\".7\" transform=\"rotate(-40 30 26)\"/>", "қарындаш": "<path d=\"M18 82 L24 64 L72 16 L84 28 L36 76Z\" fill=\"#FFD23F\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M18 82 L24 64 L36 76Z\" fill=\"#F7D9B0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M18 82 L21 73 L27 79Z\" fill=\"#2E3047\"/>\n<path d=\"M72 16 L84 28 L88 24 C90 22 90 18 88 16 L84 12 C82 10 78 10 76 12Z\" fill=\"#F589B0\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M30 70 L78 22\" stroke=\"#F2B81E\" stroke-width=\"3\"/>", "құс": "<path d=\"M18 58 C18 38 36 28 54 32 C66 22 82 26 84 36 L94 40 L84 44 C84 62 68 76 46 74 C30 72 18 68 18 58Z\" fill=\"#5DB7E6\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M36 50 C46 46 60 50 62 60 C52 64 42 62 36 50Z\" fill=\"#3B8CC4\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"74\" cy=\"36\" r=\"3\" fill=\"#2E3047\"/><circle cx=\"75\" cy=\"35\" r=\"1\" fill=\"#fff\"/>\n<path d=\"M18 58 L6 52 L10 64 Z\" fill=\"#3B8CC4\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M42 74 L40 86 M52 74 L52 86 M36 86 L44 86 M48 86 L56 86\" fill=\"none\" stroke=\"#2E3047\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M84 38 L94 40 L84 44Z\" fill=\"#F6B73C\" stroke=\"#2E3047\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>", "бал": "<path d=\"M26 34 L74 34 C80 44 82 56 80 66 C78 80 66 88 50 88 C34 88 22 80 20 66 C18 56 20 44 26 34Z\" fill=\"#F6B73C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"22\" y=\"22\" width=\"56\" height=\"12\" rx=\"4\" fill=\"#C2610C\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M26 46 C34 50 38 56 34 60 C30 56 28 50 26 46Z\" fill=\"#FFD86A\"/>\n<rect x=\"34\" y=\"52\" width=\"32\" height=\"18\" rx=\"4\" fill=\"#FFF4DE\" stroke=\"#2E3047\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><text x=\"50\" y=\"66\" text-anchor=\"middle\" font-family=\"Montserrat\" font-weight=\"800\" font-size=\"11\" fill=\"#2E3047\">БАЛ</text>"};
+const icon=(n,sz)=>`<svg viewBox="0 0 100 100" width="${sz||160}" height="${sz||160}" role="img" aria-label="${esc(n)}">${IC[n]}</svg>`;
+const SYL={алма:2,ара:2,әтеш:2,ағаш:2,балық:2,бақа:2,доп:1,домбыра:3,қоян:2,кесе:2,кітап:2,қаз:1,мысық:2,сағат:2,шар:1,шана:2,тышқан:2,үй:1,үкі:2,ұшақ:2,гүл:1,жүзім:2,көбелек:3,піл:1,түлкі:2,ине:2,ит:1,күн:1,айна:2,жұлдыз:2,сәбіз:2,етік:2,ою:2,тиін:2,нан:1,шырша:2,қасық:2,қарындаш:3,құс:1,бал:1};
+const BACK=new Set('аоұы'),FRONT=new Set('әеөүі');
+const hard=w=>{for(const c of w){if(FRONT.has(c))return 'жіңішке';if(BACK.has(c))return 'жуан'}return 'жуан'};
+const PRE=[
+{id:'p-syl',mod:'Ересекпен бірге',t:'Суретті ата, буынын сана',d:'Суреттің атын айт, әр буынға алақан соқ. Неше рет соқтың?',q:'Неше буын?',pic:true,items:Object.keys(SYL).map(w=>[w,String(SYL[w])]),opts:['1','2','3']},
+{id:'p-first',mod:'Ересекпен бірге',t:'Бірінші дыбыс',d:'Әріпке қара, ересек оның дыбысын айтып береді. Қай суреттің аты осы дыбыстан басталады?',q:'Қай сурет осы дыбыстан басталады?',first:true},
+{id:'p-vow',mod:'Ересекпен бірге',t:'Жуан ба, жіңішке ме? (суретпен)',d:'Суреттің атын созып айт. Дауыстысы жуан ба, жіңішке ме?',q:'Бұл сөз қандай?',pic:true,items:Object.keys(SYL).filter(w=>w!=='ит').map(w=>[w,hard(w)]),opts:['жуан','жіңішке']},
+{id:'p-trace',mod:'Ересекпен бірге',t:'Әріпті саусақпен сал',d:'Әріпті саусағыңмен немесе тышқанмен бақылап сал. Салып жатып, дыбысын айт.',q:'',trace:true,items:['А','Ә','Б','Д','Е','Ж','З','И','К','Қ','Л','М','Н','Ң','О','Ө','П','Р','С','Т','У','Ұ','Ү','Ы','І','Ш','Ғ','Г']}
+];
+const ROUND=10;
+const ALL=[...PRE,...G];
+let g=0,i=0,sc=0,done=false,order=[],sn=1,t0=0,tick=0,picked=[];
+let best=store.get('sjq-best',{});
+function starsFor(id){const b=best[id];if(b==null)return 0;if(id==='schulte')return b<=40?3:b<=60?2:1;return b>=9?3:b>=6?2:b>=1?1:0}
+function starHtml(n){return '★'.repeat(n)+'<i>'+'★'.repeat(3-n)+'</i>'}
+function card(x,k){return `<button class="gcard" type="button" data-k="${k}"><small>${x.mod}</small><h3>${x.t}</h3><p>${x.d}</p>${x.trace?'':`<div class="stars" aria-label="${starsFor(x.id)} жұлдыз">${starHtml(starsFor(x.id))}</div>`}</button>`}
+function showHub(){tok++;$('hubv').hidden=false;$('playv').hidden=true;stopTrace();
+ $('hub0').innerHTML=PRE.map((x,k)=>card(x,k)).join('');
+ $('hub').innerHTML=G.map((x,k)=>card(x,k+PRE.length)).join('');
+ document.querySelectorAll('#hub0 .gcard,#hub .gcard').forEach(b=>b.onclick=()=>start(+b.dataset.k))}
+let tok=0;
+function start(n){tok++;g=n;sc=0;i=0;clearInterval(tick);$('hubv').hidden=true;$('playv').hidden=false;
+ const x=ALL[g];$('gt').textContent=x.t;$('gd').textContent=x.d;$('q').textContent=x.q;
+ const S=!!x.schulte,TR=!!x.trace;$('sch').hidden=!S;$('w').hidden=S||TR;$('opts').hidden=S||TR;$('cv').hidden=!TR;$('cap').hidden=true;
+ $('clr').hidden=!TR;$('shw').hidden=!(x.pic||x.first);$('say').hidden=!(x.pic||x.first)||!kkVoice();$('voicenote').hidden=!(x.pic||x.first)||!!kkVoice();
+ $('sl').textContent=S?'Уақыт (секунд):':'Дұрыс жауап:';$('nx').hidden=S;$('rs').textContent=S?'Жаңа кесте':'Басынан';
+ $('w').className='word'+(x.sent?' s':'');$('opts').className='opts'+(x.mirror?' mir':'');
+ if(S){schulte();return}
+ if(TR){$('sl').textContent='Әріп:';$('nx').hidden=false;i=0;order=shuffle([...x.items.keys()]);traceShow();return}
+ if(x.first){order=makeFirst();show();return}
+ order=shuffle([...x.items.keys()]).slice(0,ROUND);show()}
+function cur(){const x=ALL[g];return x.first?order[i]:x.items[order[i]]}
+function setProg(){$('pr').style.width=(i/ROUND*100)+'%';$('sc').textContent=sc+' / '+ROUND}
+function show(){done=false;picked=[];setProg();$('fb').textContent='';$('fb').className='fb';
+ if(i>=order.length){finish();return}
+ const x=ALL[g],it=cur();let op;$('cap').hidden=true;
+ if(x.first){$('w').innerHTML=`<span style="font-size:1.4em">${esc(it.L)}</span>`;$('cap').textContent='';
+  $('opts').className='picopts';$('opts').innerHTML=it.opts.map(n=>`<button type="button">${icon(n,110)}</button>`).join('');
+  [...$('opts').children].forEach((b,k)=>b.onclick=()=>{if(!done)say(it.opts[k]);pick(it.opts[k]===it.ans)});return}
+ if(x.pic){$('opts').className='opts';$('w').innerHTML=icon(it[0]);$('cap').textContent=it[0];
+  $('opts').innerHTML=x.opts.map(o=>`<button type="button">${esc(o)}</button>`).join('');
+  [...$('opts').children].forEach((b,k)=>b.onclick=()=>pick(x.opts[k]===it[1]));return}
+ if(x.mirror){$('w').textContent='';const pos=Math.floor(Math.random()*4);op=[0,1,2,3].map(k=>k===pos);
+  $('opts').innerHTML=op.map((ok,k)=>`<button type="button" class="${ok?'':'m'}" aria-label="${k+1}-әріп"><span>${esc(it)}</span></button>`).join('');
+  [...$('opts').children].forEach((b,k)=>b.onclick=()=>pick(op[k]));return}
+ if(x.build){$('w').textContent='…';op=shuffle([...it.keys()]);
+  $('opts').innerHTML=op.map(k=>`<button type="button">${esc(it[k])}</button>`).join('');
+  [...$('opts').children].forEach((b,j)=>b.onclick=()=>{if(done||b.classList.contains('used'))return;picked.push(op[j]);b.classList.add('used');
+   $('w').textContent=picked.map(k=>it[k]).join('');if(picked.length===it.length)pick(picked.every((v,k)=>v===k))});return}
+ $('w').textContent=x.blank?it[0]:x.sent?it[0]:g===7?it[0]+' + ?':it[0];
+ op=x.opts||shuffle([it[1],it[2]]);
+ $('opts').innerHTML=op.map(o=>`<button type="button">${x.opts&&x.id==='plural'?'-':''}${esc(o)}</button>`).join('');
+ [...$('opts').children].forEach((b,k)=>b.onclick=()=>pick(op[k]===it[1]))}
+function pick(ok){if(done)return;const x=ALL[g],it=cur();
+ if(ok){done=true;sc++;$('fb').className='fb ok';let full='';
+  if(x.first)full=it.ans+' – '+it.L.split(' ')[0]+' дыбысынан басталады';else if(x.pic&&x.id==='p-syl')full=it[0]+' – '+it[1]+' буын';else if(x.pic)full=it[0]+' – '+it[1]+' сөз';else if(x.blank)full=it[0].replace('_',it[1]);else if(x.id==='plural')full=it[0]+it[1];else if(x.build)full=it.join('');else if(x.id==='syl')full=it[0]+' – '+it[1]+' буын';else if(x.sent)full=it[1]+' сөз';else if(x.id==='vow')full=it[0]+' – '+it[1]+' сөз';
+  $('fb').textContent='Дұрыс! '+full;if(x.pic||x.first){$('cap').hidden=false;$('cap').textContent=x.first?it.ans:it[0]}if(x.blank||x.id==='plural'||x.build)$('w').textContent=full;
+  {const t=tok;setTimeout(()=>{if(t===tok){i++;show()}},1300)}}
+ else{$('fb').className='fb no';
+  if(x.build){$('fb').textContent='Буындардың реті басқа. Сөзді айтып, қайта құрастыр.';{const t=tok;setTimeout(()=>{if(t===tok)show()},1200)}}
+  else $('fb').textContent='Қайта байқап көр: сөзді дауыстап айт.'}}
+function finish(){$('pr').style.width='100%';const id=ALL[g].id;if(best[id]==null||sc>best[id]){best[id]=sc;store.set('sjq-best',best)}
+ const n=starsFor(id);$('w').innerHTML=`<span class="stars" style="font-size:56px">${starHtml(n)}</span>`;
+ $('opts').innerHTML='';$('fb').className='fb ok';$('fb').textContent=`${ROUND} сұрақтан ${sc} дұрыс жауап. ${n===3?'Керемет!':n===2?'Жақсы! Тағы бір рет ойнап көр.':'Тағы жаттығайық!'}`}
+function schulte(){clearInterval(tick);sn=1;$('sc').textContent='0';$('pr').style.width='0%';$('fb').className='fb';$('fb').textContent='1 санынан баста';
+ const nums=shuffle([...Array(25)].map((_,k)=>k+1));
+ $('sch').innerHTML=nums.map(n=>`<button type="button" data-n="${n}">${n}</button>`).join('');
+ [...$('sch').children].forEach(b=>b.onclick=()=>{const n=+b.dataset.n;
+  if(n!==sn){$('fb').className='fb no';$('fb').textContent=sn+' санын ізде';return}
+  if(sn===1){t0=Date.now();tick=setInterval(()=>$('sc').textContent=Math.round((Date.now()-t0)/1000),500)}
+  b.classList.add('done');$('pr').style.width=(sn/25*100)+'%';$('fb').className='fb ok';$('fb').textContent=sn<25?'Енді '+(sn+1):'';sn++;
+  if(sn>25){clearInterval(tick);const s=Math.round((Date.now()-t0)/1000);$('sc').textContent=s;
+   if(best.schulte==null||s<best.schulte){best.schulte=s;store.set('sjq-best',best)}
+   $('fb').textContent='Жарайсың! '+s+' секунд. Ең жақсы нәтиже: '+best.schulte+' с.'}})}
+$('nx').onclick=()=>{if(ALL[g].trace){i=(i+1)%order.length;traceShow();return}if(i<order.length){i++;show()}};
+
+function makeFirst(){const ws=Object.keys(SYL);const by={};ws.forEach(w=>{const c=w[0];(by[c]=by[c]||[]).push(w)});
+ const ls=shuffle(Object.keys(by));const out=[];for(const c of ls){if(out.length>=ROUND)break;const ans=by[c][Math.floor(Math.random()*by[c].length)];
+  const oth=shuffle(ws.filter(w=>w[0]!==c)).slice(0,2);out.push({L:c.toUpperCase()+' '+c,ans,opts:shuffle([ans,...oth])})}return out}
+let VOICE=null;
+function kkVoice(){try{if(!('speechSynthesis' in window))return null;VOICE=speechSynthesis.getVoices().find(v=>/^kk/i.test(v.lang))||null;return VOICE}catch(e){return null}}
+try{speechSynthesis.onvoiceschanged=()=>{if(!$('playv').hidden){const x=ALL[g];if(x.pic||x.first){$('say').hidden=!kkVoice();$('voicenote').hidden=!!kkVoice()}}}}catch(e){}
+function say(t){try{if(!kkVoice())return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.voice=VOICE;u.lang=VOICE.lang;u.rate=.8;speechSynthesis.speak(u)}catch(e){}}
+$('say').onclick=()=>{const x=ALL[g],it=cur();if(!it)return;say(x.first?it.L.split(' ')[1]:it[0])};
+$('shw').onclick=()=>{const x=ALL[g],it=cur();if(!it)return;$('cap').hidden=false;$('cap').textContent=x.first?it.opts.join(' · '):it[0]};
+const cv=$('cv'),cx=cv.getContext('2d');let drawing=false;
+function traceShow(){const L=ALL[g].items[order[i]];$('sc').textContent=L;$('pr').style.width=((i+1)/order.length*100)+'%';$('fb').className='fb';$('fb').textContent='Әріпті бақылап сал, дыбысын айт.';
+ cx.clearRect(0,0,420,420);const css=getComputedStyle(document.body);cx.fillStyle=css.getPropertyValue('--line')||'#E5DFCF';cx.globalAlpha=1;
+ cx.font='900 330px Nunito, Verdana, sans-serif';cx.textAlign='center';cx.textBaseline='middle';cx.fillStyle='rgba(47,93,168,.18)';cx.fillText(L,210,225);
+ cx.lineWidth=16;cx.lineCap='round';cx.lineJoin='round';cx.strokeStyle='#FFC93C'}
+function pos(e){const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*420/r.width,(e.clientY-r.top)*420/r.height]}
+cv.addEventListener('pointerdown',e=>{drawing=true;cv.setPointerCapture(e.pointerId);const[a,b]=pos(e);cx.beginPath();cx.moveTo(a,b)});
+cv.addEventListener('pointermove',e=>{if(!drawing)return;const[a,b]=pos(e);cx.lineTo(a,b);cx.stroke()});
+addEventListener('pointerup',()=>drawing=false);
+$('clr').onclick=traceShow;
+function stopTrace(){drawing=false}
+$('rs').onclick=()=>start(g);
+$('back').onclick=showHub;
+
+/* ---------- оқу тренажері ---------- */
+const RS=[
+{t:'Буын кестесі',k:'cols',d:['ма','мә','мо','мө','мұ','мү','мы','мі','на','нә','но','нө','са','сә','со','сө','та','тә','то','тө','ла','лә','ло','лө','ам','әм','ан','ән','ас','әс','ат','әт']},
+{t:'Сөздер (1-деңгей)',k:'cols',d:['ата','ана','әже','ине','ою','ара','бала','қала','кеме','тоты','сағат','қасық','балық','көлік','дәптер','тышқан','мектеп','қарбыз','алма','шана','кітап','орман','өзен','гүлдер','балапан','көбелек','қарындаш','жапырақ','құмырсқа','ойыншық','кітапхана','жұлдыз']},
+{t:'Мәтін: «Ерлан мен торғай»',k:'txt',d:'Қыс түсті. Ерлан мектептен келе жатып, қарда отырған кішкентай торғайды көрді. Торғай тоңып, ұша алмай қалыпты. Ерлан оны қолына алып, үйге әкелді. Анасы екеуі торғайға жылы ұя жасап, жем берді. Көктем шыққанда Ерлан торғайды далаға ұшырды. Торғай шырылдап, оған алғыс айтқандай болды.'},
+{t:'Мәтін: «Кірпі»',k:'txt',d:'Кірпі – орманда, бақта және дала шетінде тіршілік ететін кішкентай жануар. Оның арқасы мен бүйірін үшкір тікенектер жауып тұрады. Қауіп төнсе, кірпі доп сияқты домалақтанып, тікенектерін жан-жаққа тосады. Кірпі күндіз ұйықтап, түнде қорек іздейді. Ол жәндіктерді, құрттарды, кейде жидектерді жейді. Күз түскенде кірпі жапырақтардан жылы ін жасайды да, көктемге дейін ұйықтайды.'}];
+let rs=0,rt=0,rleft=60;
+$('rsets').innerHTML=RS.map((r,k)=>`<button class="btn l" type="button" data-k="${k}" aria-pressed="${k===0}">${r.t}</button>`).join('');
+function rshow(){const r=RS[rs];[...$('rsets').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===rs));
+ if(r.k==='cols'){$('rtext').className='rtext';$('rtext').innerHTML='<div class="cols">'+r.d.map(w=>`<span>${esc(w)}</span>`).join('')+'</div>'}
+ else{$('rtext').className='rtext txt';$('rtext').textContent=r.d}}
+[...$('rsets').children].forEach(b=>b.onclick=()=>{rs=+b.dataset.k;rshow()});
+$('tgo').onclick=()=>{clearInterval(rt);rleft=60;$('tm').textContent=rleft;rt=setInterval(()=>{rleft--;$('tm').textContent=rleft;if(rleft<=0){clearInterval(rt);$('tm').textContent='Тоқта!';$('rwords').focus()}},1000)};
+$('tst').onclick=()=>{clearInterval(rt);$('tm').textContent='60'};
+let hist=store.get('sjq-reading',[]);
+function today(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function drawChart(){const nm=$('rname').value.trim();const rows=hist.filter(h=>!nm||h.n===nm).slice(-10);
+ if(!rows.length){$('chart').innerHTML='<p style="color:var(--soft);font-size:15px">Нәтиже сақталғанда, осы жерде график пайда болады.</p>';return}
+ const mx=Math.max(...rows.map(r=>r.w),40);
+ $('chart').innerHTML='<p style="font-weight:700;margin-bottom:8px">'+(nm?esc(nm)+': ':'')+'1 минуттағы сөз саны</p>'+rows.map(r=>`<div class="bar"><span>${esc(r.d.slice(5).split('-').reverse().join('.'))}</span><div><span style="width:${r.w/mx*100}%"></span></div><b>${esc(r.w)}</b></div>`).join('')}
+$('rsave').onclick=()=>{const w=parseInt($('rwords').value,10);if(!(w>=0&&w<=300)){$('rmsg').textContent='Сөз санын 0 мен 300 аралығында жазыңыз.';return}
+ hist.push({n:$('rname').value.trim(),w,d:today(),s:RS[rs].t});store.set('sjq-reading',hist);$('rwords').value='';$('rmsg').textContent='Сақталды. Нәтиже осы құрылғыда ғана тұрады.';drawChart()};
+$('rname').addEventListener('input',drawChart);
+rshow();drawChart();
+
+/* ---------- тексеру парағы ---------- */
+const CK={
+'1':[['Ұқсас дыбыстарды естіп ажырата алмайды','қ–к, с–ш, б–п: «бал» мен «пал» бірдей естіледі'],['Сөзді буынға бөле алмайды','«балапан» сөзінде неше буын барын айта алмайды'],['Сөздегі бірінші дыбысты ата алмайды',''],['Кейбір дыбыстарды дұрыс айтпайды','р, л, ш, ж, с, з дыбыстары'],['Оң мен солды жиі шатастырады',''],['Әріптерді ұзақ есте сақтай алмайды','бір әріпті қайта-қайта ұмытады'],['Әріптерді айнадағыдай теріс жазады','З, Е, Б, Р, К'],['Әріптеп оқудан буындап оқуға көше алмай жүр',''],['Көшіріп жазғанда әріп түсіріп кетеді',''],['Ауызша сөйлемде жалғауды қате қолданады','«мектеп барамын», «балалер»']],
+'2':[['Жуан мен жіңішке дауыстыны шатастырады','«құс» орнына «күс»'],['Ұқсас дыбыстардың әріптерін ауыстырады','«бал» орнына «пал», «шана» орнына «сана»'],['Әріпті немесе буынды түсіріп кетеді','«балалар» орнына «балар»'],['Сөздерді бірге жазады','«менүйге»'],['ә, ғ, қ, ң, ө, ұ, ү, і белгілерін түсіреді','«агаш», «коз»'],['п–н, т–ш, б–д әріптерін шатастырады',''],['Әлі де буындап, баяу оқиды',''],['Сөздің соңын «ойдан» құрастырып оқиды',''],['Ереже біле тұра, бір қатені қайталай береді',''],['Жазу жұмысынан қашады, жылайды немесе тез шаршайды','']],
+'3':[['Жалғауларды қате жалғайды','«мектептар», «мектеп барды»'],['Дисграфиялық қателер әлі де тұрақты','әріп ауыстыру, түсіру, айналы жазу'],['Оқу жылдамдығы сыныптастарынан айтарлықтай баяу',''],['Оқығанын түсінбейді, айтып бере алмайды',''],['Жолды аттап кетеді немесе бір жолды қайта оқиды',''],['Сөз соңын өзгертіп оқиды','«балалар» орнына «балапан»'],['Диктантта көшіргенге қарағанда әлдеқайда көп қате жібереді',''],['Сөйлемнің шекарасын көрмейді, нүкте қоймайды',''],['Өз жазғанындағы қатені өзі таба алмайды',''],['Оқу мен жазуға деген ынтасы төмендеген','']]};
+const GN={'1':'1-сынып','2':'2-сынып','3':'3–4-сынып'};
+let cg='1';
+$('gsel').innerHTML=Object.keys(GN).map(k=>`<button type="button" data-g="${k}" aria-pressed="${k==='1'}">${GN[k]}</button>`).join('');
+function ckShow(){[...$('gsel').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===cg));
+ $('chk').innerHTML=CK[cg].map((c,k)=>`<label><input type="checkbox" id="ck${cg}_${k}"><span>${c[0]}${c[1]?`<small>${c[1]}</small>`:''}</span></label>`).join('');
+ $('chk').querySelectorAll('input').forEach(e=>e.addEventListener('change',ckRes));ckRes()}
+function ckRes(){const n=$('chk').querySelectorAll('input:checked').length;let h,t;
+ if(n<=2){h='Қазір алаңдауға негіз аз';t='Бір-екі белгі көп балада кездеседі. Үйде күнделікті оқуды жалғастырып, бір айдан кейін қайта белгілеп көріңіз.'}
+ else if(n<=5){h='Назар аударып, бақылаңыз';t='Бірнеше белгі қатар кездеседі. Мұғаліммен сөйлесіп, «Ойындар» мен «Оқу тренажерін» күнделікті 10–15 минут қолданыңыз. Белгілер азаймаса, логопедке көрсетіңіз.'}
+ else{h='Логопедке көрсету ұсынылады';t='Белгілер көп және тұрақты. Мектеп логопедіне хабарласыңыз: ерте басталған жұмыс ең тиімді. Бала әлі әріп танымаса, «Ойындар» бөліміндегі суретті ойындардан бастаңыз. Бұл парақ диагноз қоймайды, тек кеңес береді.'}
+ $('res').innerHTML=`<p style="color:var(--soft);font-weight:700">Белгіленді: ${n} / ${CK[cg].length}</p><h3>${h}</h3><p>${t}</p>`}
+[...$('gsel').children].forEach(b=>b.onclick=()=>{cg=b.dataset.g;ckShow()});
+ckShow();
+
+/* ---------- сабақтар ---------- */
+const T=[['Жаттығу',3,'#FFE29A'],['Есту',6,'#BFD3F2'],['Көру',5,'#D9CCF2'],['Оқу',7,'#BFE3E8'],['Жазу',7,'#F7D2B0'],['Бағалау',2,'#E4E8F0']];
+$('tl').innerHTML=T.map(t=>`<div style="flex:${t[1]};background:${t[2]}"><b>${t[0]}</b><span>${t[1]} мин</span></div>`).join('');
+const LS=['Дауысты және дауыссыз дыбыстар. Үндестік заңы','А мен Ә','О мен Ө','Ұ мен Ү','Ы мен І','Қ мен К','Ғ мен Г','Б мен П','Д мен Т','С мен Ш','З мен Ж','Н мен Ң','Р мен Л','Дыбыс қайда тұр? Модульді қорытындылау',
+'Сөйлем және сөз. Сөйлемнің шекарасы','Сөздің шекарасы. Шылаулар бөлек жазылады','Сөзді буынға бөлеміз. Буындардан сөз құраймыз','Тасымалдау ережесі. Сөз сатысы','Дыбыстық талдау. Дыбыс пен әріп','Сөз ойындары: ребус, анаграмма, кроссворд',
+'Оң мен сол, жоғары мен төмен. Графикалық диктант','Симметрия. Әріп неден құралады?','Қазақ әріптерінің «белгісі»','П мен Н, П мен Т, Т мен Ш','Б мен Д, И мен У, З мен Е','Айнадағы әріптер. Жасырынған және аяқталмаған әріптер','Көру есі. Мұқият бол! (корректурлық сынама)',
+'Біреу және көп: көптік жалғауы','Қайда? Қайдан? Қайда барады? (барыс, жатыс, шығыс септіктері)','Кімнің? Ненің? (ілік септігі және тәуелдік жалғауы)','Түбір мен жұрнақ. Жаңа сөз жасаймыз','Сөздерден – сөйлем, сөйлемдерден – мәтін',
+'Буын кестелері және сөз бағаналары','Шульте кестелері. Сөз пирамидасы','Болжап оқы: сөз бен сөйлемнің соңы','Оқы да орында! Оқы да сал!','Мәтінмен жұмыс: «Мамық», «Ерлан мен торғай»','Мәтінмен жұмыс: «Кірпі». Мақал-мәтелдер','Мен – тексеруші! Қатемен жұмыс және диктанттар'];
+const LM=[14,6,7,5,7];const modOf=n=>{let s=0;for(let k=0;k<5;k++){s+=LM[k];if(n<=s)return k}};
+$('lm').innerHTML='<option value="">Барлық модуль</option>'+M.map((m,k)=>`<option value="${k}">${m[0]}. ${m[1]}</option>`).join('');
+function lsShow(){const q=$('lq').value.trim().toLowerCase(),m=$('lm').value;
+ const rows=LS.map((t,k)=>[k+1,t,modOf(k+1)]).filter(r=>(m===''||r[2]===+m)&&(!q||r[1].toLowerCase().includes(q)));
+ $('ls').innerHTML=rows.length?rows.map(r=>`<div class="li"><b>${r[0]}</b><span>${esc(r[1])}</span><small>${M[r[2]][1]} · 30 мин</small></div>`).join(''):'<p style="color:var(--soft)">Ештеңе табылмады.</p>'}
+$('lq').addEventListener('input',lsShow);$('lm').addEventListener('change',lsShow);lsShow();
+const MI=[['Дыбысты ұста','Мұғалім сөздерді айтады, оқушылар берілген дыбыс естілгенде қол соғады.','[қ]: қала, кесе, қасық, көл, қой'],['Жуан ба, жіңішке ме?','Сөзді естіп, жуан болса көк, жіңішке болса сары карточка көтереді.','бала, мектеп, құс, гүл, тау, үй'],['Сөйлемде неше сөз?','Мұғалім сөйлем айтады, оқушылар саусақпен сөз санын көрсетеді.','Асан мен Әсел сурет салды (5)'],['Буын кестесі','Кестені 1 минут хормен, сосын жеке оқиды.','ма – мә – ам – әм'],['Қатесін тап','Тақтадағы сөйлемде әдейі жіберілген 2–3 қатені табады.','Кус агашка конды.'],['Сайттағы ойын','Интерактивті тақтада бір ойынды бүкіл сынып болып ойнайды.','«Айна әріп», «Шашылған буындар»']];
+$('mins').innerHTML=MI.map(m=>`<div class="min"><h3>${m[0]}</h3><p>${m[1]}</p><small>${m[2]}</small></div>`).join('');
+
+/* ---------- ата-анаға ---------- */
+const TP=[['Күн сайын','Ұзақ, бірақ сирек сабақтан қысқа, тұрақты жаттығу тиімді.'],['Кезектесіп оқыңыз','Бір сөйлемді сіз, келесісін бала оқысын. Соңында мазмұнын сұраңыз.'],['Алдымен ауызша','Сөзді дауыстап айтып, буынға бөліп, содан кейін ғана жаздырыңыз.'],['Бірге тексеріңіз','Жазғанын буынға бөліп, бірге оқып шығыңыз.'],['Қолды дамытыңыз','Ермексаз, мозаика, моншақ тізу, қайшымен қию.'],['Ұрыспаңыз','Қатені бірге табыңыз, табысты міндетті түрде мақтаңыз.'],['Айына екі рет өлшеңіз','Оқу тренажерімен 1 минуттағы сөз санын жазып, графикті бірге қараңыз.']];
+$('tips').innerHTML=TP.map((t,k)=>`<div class="tip"><b>${k+1}</b><p><strong>${t[0]}</strong>${t[1]}</p></div>`).join('');
+const HG=[['Сөз тізбегі','Алдыңғы сөздің соңғы дыбысынан басталатын сөз айтыңыз: қала – алма – ата – …'],['Дыбысты ұста','Сіз сөз айтасыз, [ш] естілсе, бала қол соғады.'],['Неше буын?','Көшедегі заттардың атын буынға бөліп, алақан соғыңыз.'],['Біреу – көп','Бір алма – көп … (алмалар). Бір үй – көп … (үйлер).'],['Не өзгерді?','Үстелге 5 зат қойып, бала көзін жұмғанда біреуін алыңыз.'],['Әріп іздеу','Дүкендегі жазулардан берілген әріпті табыңыз.']];
+$('hg').innerHTML=HG.map(h=>`<dt>${h[0]}</dt><dd>${h[1]}</dd>`).join('');
+
+route();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
